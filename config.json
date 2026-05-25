@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploadersender",
+        "uuid": 331403,
+        "checksum": "ct2z3q"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
